@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Node
+crm_overrides/public/node_modules/
+node_modules/
+.yarn/
+.yarn-cache/
+
+# Frontend build output (DO NOT COMMIT)
+crm_overrides/public/frontend/
+dist/
+.vite/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
